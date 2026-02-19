@@ -1,0 +1,20 @@
+# Ignore datasets
+*.csv
+*.parquet
+*.npz
+
+# Ignore model weights
+*.pth
+*.pkl
+*.json
+
+# Ignore synthetic data folders
+synthetic_data/
+
+# Ignore notebooks output
+*.ipynb_checkpoints
+
+# Ignore large data folders
+system1/*.csv
+system2/*.csv
+pipeline/*.csv
